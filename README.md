@@ -94,4 +94,4 @@ Without a key, or if Gemini cannot be reached, the game uses the offline story d
 - `infinite_story/infinite_story.py` — story loading and optional Gemini generation
 - `requirements.txt` — Python package dependencies
 
-Include these files and folders when publishing the repository. Before publishing, verify that you have permission to redistribute all card and background artwork, and include any required attribution or license notices.
+Include these files and folders when publishing the repository. The image assets are either CC0 or generated with ChatGPT. Keep any source or license notes for CC0 artwork, and update this note if you add or replace assets.
