@@ -5,7 +5,7 @@ Attributions for third-party assets used in Tarot Adventure.
 ---
 
 
-## Rider-Waite-Smith card images (MVP deck)
+## Rider-Waite-Smith card images 
 
 - **Used for:** the card images in the game.
 - **Source:** "Rider-Waite-Smith Tarot Cards" by Luciella Elisabeth Scarlett (itch.io: `luciellaes`), https://luciellaes.itch.io/rider-waite-smith-tarot-cards-cc0
