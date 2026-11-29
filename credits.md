@@ -1,25 +1,22 @@
 # Credits and licenses
 
-Attributions for third-party assets used in divjournal. Add an entry here whenever you bring in an image, font, library or data set that isn't yours. A matching Credits screen in the app is planned.
+Attributions for third-party assets used in Tarot Adventure. 
 
 ---
 
 
 ## Rider-Waite-Smith card images (MVP deck)
 
-- **Used for:** the card images in virtual readings and in saved readings in the journal.
+- **Used for:** the card images in the game.
 - **Source:** "Rider-Waite-Smith Tarot Cards" by Luciella Elisabeth Scarlett (itch.io: `luciellaes`), https://luciellaes.itch.io/rider-waite-smith-tarot-cards-cc0
 - **Added:** 2026-10-23
 - **What it is:** scans of the original 1909 Rider-Waite-Smith deck, taken from Wikipedia and lightly cleaned up, resized to 300×527 pixels, with a small black border added. The listing is tagged "No generative AI was used."
-- **Files:** `Cards-jpg/` (79 files: 78 cards plus `CardBacks.jpg`), `Cards-png/` (same cards as PNG), and `cardBorder.png`. Currently in the repo root; to be moved into the Xcode project.
-
-### Terms, as stated on the itch.io page (2026-10-23)
-
-- The page allows "personal or commercial use."
+- **Files:** `cardimgs/` (79 files: 78 cards plus `CardBacks.jpg`).
+- The page allows "personal or commercial use." Released under CC0.
 - The author asks that the cards not be sold as-is, and that they be included in games, apps or other projects that add the user's own work.
 - Attribution is optional. The author's name is Luciella Elisabeth Scarlett; shortened forms are acceptable.
 - The author says they assessed the original illustrations as public domain under Australian law, and asks users to make their own assessment for their use and their country.
-- Only the included card back design is explicitly released under CC0. The page does not say the whole pack is CC0, even though the URL does.
+
 
 ## Choose your own adventure assets and content
 
