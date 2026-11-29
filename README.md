@@ -1,3 +1,6 @@
+<img width="1365" height="768" alt="tarot_background" src="https://github.com/user-attachments/assets/ce15bd9b-3e3e-4f3f-8384-37677e149b89" />
+
+
 # Tarot Adventure
 
 A desktop tarot game where story choices are shaped by a randomly drawn card. Choose an action in the adventure, draw and reveal one card, and let its upright or reversed meaning influence what happens next.
