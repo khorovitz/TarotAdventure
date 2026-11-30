@@ -7,6 +7,8 @@ A desktop tarot game where story choices are shaped by a randomly drawn card. Ch
 
 The game can generate story scenes with Gemini. If Gemini is not configured or unavailable, it continues using the included offline story scenes and tarot meanings.
 
+Demo Link: https://www.youtube.com/watch?v=D2kyt_8Bk5k
+
 ## Requirements
 
 - Python 3
@@ -97,4 +99,5 @@ Without a key, or if Gemini cannot be reached, the game uses the offline story d
 - `infinite_story/infinite_story.py` — story loading and optional Gemini generation
 - `requirements.txt` — Python package dependencies
 
-Include these files and folders when publishing the repository. The image assets are either CC0 or generated with ChatGPT. Keep any source or license notes for CC0 artwork, and update this note if you add or replace assets. For more details see `credits.md`
+The image assets are either CC0 or generated with ChatGPT. For more details see `credits.md`
+
