@@ -99,5 +99,7 @@ Without a key, or if Gemini cannot be reached, the game uses the offline story d
 - `infinite_story/infinite_story.py` — story loading and optional Gemini generation
 - `requirements.txt` — Python package dependencies
 
-The image assets are either CC0 or generated with ChatGPT. For more details see `credits.md`
+## Third party images and source
+
+For more details see `credits.md`
 
